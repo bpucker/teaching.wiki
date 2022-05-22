@@ -1,1 +1,1 @@
-Welcome to the teaching wiki!
+This wiki provides some additional background for some courses offered by Boas Pucker. Please see the [README](https://github.com/bpucker/teaching) for an overview. Educational materials are provided without any warranty. Most content is under a CC BY license to facilitate reuse. Please get in touch if you have specific questions/comments.
